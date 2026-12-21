@@ -13,11 +13,11 @@
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.0",
-    "@next/mdx": "^16.5.1",
+    "@next/mdx": "^16.5.3",
     "@once-ui-system/core": "^2.1.0",
     "classnames": "^2.5.1",
     "gray-matter": "^4.0.3",
-    "next": "^16.5.1",
+    "next": "^16.5.3",
     "next-mdx-remote": "^6.0.0",
     "prismjs": "^1.30.0",
     "react": "19.3.1",
@@ -28,13 +28,13 @@
   },
   "devDependencies": {
     "@types/node": "^20",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "^19.2.3",
-    "rimraf": "^6.1.5",
+    "rimraf": "^6.1.6",
     "typescript": "^5"
   },
   "overrides": {
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "^19.2.3",
     "minimatch@11": "^11.0.10",
     "glob@14": "^14.0.8"

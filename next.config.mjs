@@ -38,10 +38,6 @@ const nextConfig = {
       {
         pathname: '/**',
       },
-      {
-        pathname: '/api/og/proxy',
-        search: '?url=*',
-      },
     ],
   },
   // Reduce webpack cache size

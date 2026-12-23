@@ -1,6 +1,8 @@
 import { ImageResponse } from "next/og";
 
-export const runtime = "edge";
+// Node (Fluid) runtime: edge execution units are billed on their own line
+// (about $2 a month for a handful of renders), and ImageResponse renders the
+// same on Node.
 
 export async function GET(request: Request) {
   let url = new URL(request.url);
